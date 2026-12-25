@@ -1,0 +1,249 @@
+/* Блочная модель: ширина и высота включают padding и border */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --txt-color: #1f1f1f;
+  --bg-color: #ffffff;
+  --accent: #00a693;
+  --dark-bg: #1e1e1e;
+  --text-on-dark: #e0e0e0;
+  --border-grey: #757575;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", "Arial", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--txt-color);
+  background-color: var(--bg-color);
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+button,
+a {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+/* Контейнер: ограничивает ширину контента и выравнивает его по центру */
+.container {
+  min-width: 320px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main-footer {
+  padding: 30px 0;
+  color: var(--text-on-dark);
+  background-color: var(--dark-bg);
+}
+
+/* Меню */
+.main-nav a {
+  display: inline-block;
+  padding: 10px 14px;
+  color: var(--txt-color);
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
+}
+
+/* Кнопки */
+button {
+  /* сброс стилей по умолчанию */
+  padding: 6px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  background-color: var(--bg-color);
+  cursor: pointer;
+  text-transform: lowercase;
+}
+
+button:hover {
+  color: var(--bg-color);
+  background-color: var(--accent);
+}
+
+/* Меню навыков — список с сортировкой */
+.skill-list {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.skill-list dt {
+  margin-bottom: 6px;
+  padding: 5px 0 5px 38px;
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: 30px;
+}
+
+.skill-level {
+  margin: 4px 0 20px;
+  padding: 2px;
+  font-size: 0;
+  border: 1px solid var(--border-grey);
+  border-radius: 16px;
+}
+
+.skill-level div {
+  height: 14px;
+  background-color: var(--accent);
+  border-radius: 8px;
+}
+
+.skill-item {
+  text-transform: lowercase;
+}
+
+.skill-item_html {
+  background-image: url("../img/skill=html.svg");
+}
+
+.skill-item_css {
+  background-image: url("../img/skill=css.svg");
+}
+
+.skill-item_python {
+  background-image: url("../img/skill=python.svg");
+}
+
+.skill-item_cpp {
+  background-image: url("../img/skill=c++.svg");
+}
+
+/* Ссылки на соцсети */
+.social {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.social li {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.social-link {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 30px 30px;
+}
+
+.social-link:hover {
+  background-color: var(--accent);
+}
+
+.social-link_github {
+  background-image: url("../img/github.svg");
+}
+
+.social-link_vk {
+  background-image: url("../img/vk.svg");
+}
+
+.social-link_instagram {
+  background-image: url("../img/insta.svg");
+}
+
+.social-link_telegram {
+  background-image: url("../img/tg.svg");
+}
+
+.social-link_x {
+  background-image: url("../img/x.svg");
+}
+
+/* Ссылки на контакты */
+.contact {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.contact li {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-link {
+  display: block;
+  padding: 8px 0 8px 42px;
+  color: var(--txt-color);
+  text-decoration: none;
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 30px 30px;
+}
+
+.contact-link:hover {
+  color: var(--accent);
+}
+
+.contact-link_phone {
+  background-image: url("../img/icon=phone.svg");
+}
+
+.contact-link_mail {
+  background-image: url("../img/icon=email.svg");
+}
+
+/* Главное фото */
+.intro-photo {
+  border-radius: 50%;
+}
