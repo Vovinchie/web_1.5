@@ -6,12 +6,9 @@
 }
 
 :root {
-  --txt-color: #1f1f1f;
-  --bg-color: #ffffff;
-  --accent: #00a693;
-  --dark-bg: #1e1e1e;
-  --text-on-dark: #e0e0e0;
-  --border-grey: #757575;
+  --txt-color: #212121;
+  --accent: #09A494;
+  --bg-color: #FFFFFF;
 }
 
 body {
@@ -65,11 +62,23 @@ a {
 
 .main-footer {
   padding: 30px 0;
-  color: var(--text-on-dark);
-  background-color: var(--dark-bg);
+  color: var(--bg-color);
+  background-color: var(--txt-color);
 }
 
 /* Меню */
+.main-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.main-nav li {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+}
+
 .main-nav a {
   display: inline-block;
   padding: 10px 15px;
@@ -117,7 +126,7 @@ button:hover {
   margin: 4px 0 20px;
   padding: 2px;
   font-size: 0;
-  border: 1px solid var(--border-grey);
+  border: 1px solid var(--txt-color);
   border-radius: 16px;
 }
 
@@ -175,8 +184,8 @@ button:hover {
 
 .social-link {
   display: block;
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   border: 1px solid var(--accent);
   border-radius: 50%;
   background-repeat: no-repeat;
