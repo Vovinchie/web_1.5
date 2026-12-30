@@ -138,6 +138,32 @@ button:hover {
 }
 
 /* Меню навыков — список с сортировкой */
+.skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.skills-header h2 {
+  margin: 0;
+}
+
+.skills-sort {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.skills-sort p {
+  margin: 0;
+}
+
+.skills-buttons {
+  display: flex;
+  gap: 20px;
+}
+
 .skill-list {
   margin: 0;
   padding: 0;
