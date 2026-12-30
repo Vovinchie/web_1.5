@@ -25,6 +25,7 @@ h1 {
   font-size: 60px;
   font-weight: 700;
   line-height: 1.1;
+  margin: 0 0 20px;
 }
 
 h2 {
@@ -49,6 +50,7 @@ a {
   font-size: 38px;
   font-weight: 400;
   line-height: 1.2;
+  margin: 0;
   color: var(--accent);
 }
 
@@ -267,6 +269,13 @@ button:hover {
 }
 
 /* Главное фото */
+.intro {
+  display: flex;
+  gap: 70px;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .intro-photo {
   border-radius: 50%;
 }
