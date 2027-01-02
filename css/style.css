@@ -160,6 +160,7 @@ button:hover {
 /* Меню навыков — список с сортировкой */
 .skills-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 40px;
@@ -385,6 +386,7 @@ button:hover {
 
   h2 {
     font-size: 20px;
+    margin-bottom: 30px;
   }
 
   h3 {
@@ -469,5 +471,33 @@ button:hover {
 
   .intro h1 {
     margin-bottom: 10px;
+  }
+
+  .skills-header {
+    margin-bottom: 30px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .skills-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .skills-sort {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .skills-buttons {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .skills-buttons button {
+    width: 100%;
   }
 }
