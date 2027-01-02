@@ -367,6 +367,11 @@ button:hover {
   a {
     font-size: 16px;
   }
+
+  .intro-photo {
+    width: 300px;
+    height: 300px;
+  }
 }
 
 @media screen and (max-width: 650px) {
@@ -445,5 +450,24 @@ button:hover {
     display: block;
     padding: 10px 0;
     text-align: center;
+  }
+
+  .intro {
+    flex-direction: column-reverse;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .intro > div {
+    max-width: 100%;
+  }
+
+  .intro-photo {
+    width: 200px;
+    height: 200px;
+  }
+
+  .intro h1 {
+    margin-bottom: 10px;
   }
 }
